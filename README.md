@@ -27,6 +27,9 @@ infrastructure managed with Terraform.
   algorithm, then exports the results as fonts (.otf) and SVG icon sprites. (Private repo.)
 - **[img-rekognition-pipeline](https://github.com/jhar/img-rekognition-pipeline)**: S3 upload
   triggers a Lambda that runs Rekognition and writes results to DynamoDB, all in Terraform.
+- **[job-hub](https://github.com/jhar/job-hub)**: a small local dashboard for a job search run with Claude.
+  Daily quizzes, application stats and controls, read from plain files that Claude keeps up to date.
+  One Node file with built-in SQLite and no dependencies.
 
 **Certifications:** AWS Solutions Architect, AWS Developer, AWS AI Practitioner, HashiCorp Terraform Associate.
 
